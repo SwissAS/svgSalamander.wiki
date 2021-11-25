@@ -1,10 +1,10 @@
 Reminder steps on how to sync forked repo with upstream repo
 
-after cloning the repo
+Clone the repo
 
     > git clone https://github.com/SwissAS/svgSalamander.git
 
-add upstream link
+Add upstream link
 
     > cd .\svgSalamander\
     > git remote add upstream https://github.com/blackears/svgSalamander.git
@@ -14,13 +14,12 @@ add upstream link
     upstream        https://github.com/blackears/svgSalamander.git (fetch)
     upstream        https://github.com/blackears/svgSalamander.git (push)
 
-then, download objects and refs from upstream repo
+Then, download objects and refs from upstream repo
 
     > git fetch upstream
 
-now, incorporates changes from the named commits (since the time their histories diverged from the current branch) into the current branch.
+Now, incorporates changes from the named commits (since the time their histories diverged from the current branch) into the current branch.
 
     > git merge upstream/master
 
-resolve conflicts if any...
-
+Resolve conflicts if any...
